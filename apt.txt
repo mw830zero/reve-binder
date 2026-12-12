@@ -1,0 +1,12 @@
+curl
+wget
+git
+tmux
+htop
+nano
+vim
+jq
+tree
+unzip
+zip
+build-essential
